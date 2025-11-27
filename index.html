@@ -1,0 +1,103 @@
+<!--Create an html document and name it Miniproject 2 with the course explorer title-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Reference the stylesheet from css to use the made styles-->
+    <meta charset="UTF-8">
+    <title>Mini Project 2 - Course Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <!--Create a course header-->
+    <h1>Course Explorer</h1>
+</header>
+
+<!--Main method-->
+<main>
+    <!--Sidebar panel-->
+    <section id="sidebar">
+        <!--Load Course data panel, accepting file inputs of .json-->
+        <div class="panel">
+            <h2>Load Course Data</h2>
+            <input type="file" id="fileInput" accept=".json">
+            <div id="errorBox"></div>
+        </div>
+        <!--Filters panel with all filter options and a select option-->
+        <div class="panel">
+            <h2>Filters</h2>
+            <div class="filter-row">
+                <label for="levelFilter">Level:</label>
+                <select id="levelFilter"><option value="all">All</option></select>
+            </div>
+
+            <div class="filter-row">
+                <label for="creditsFilter">Credits:</label>
+                <select id="creditsFilter"><option value="all">All</option></select>
+            </div>
+
+            <div class="filter-row">
+                <label for="instructorFilter">Instructor:</label>
+                <select id="instructorFilter"><option value="all">All</option></select>
+            </div>
+
+            <div class="filter-row">
+                <label for="departmentFilter">Department:</label>
+                <select id="departmentFilter"><option value="all">All</option></select>
+            </div>
+
+            <div class="filter-row">
+                <label for="semesterFilter">Semester:</label>
+                <select id="semesterFilter"><option value="all">All</option></select>
+            </div>
+        </div>
+
+        <!--Sorting panel-->
+        <div class="panel">
+            <h2>Sorting</h2>
+            <div class="filter-row">
+                <label for="sortSelect">Sort by:</label>
+                <!--Sorting options-->
+                <select id="sortSelect">
+                    <option value="none">None</option>
+                    <option value="title-asc">Title (A-Z)</option>
+                    <option value="title-desc">Title (Z-A)</option>
+                    <option value="id-asc">ID (A-Z)</option>
+                    <option value="id-desc">ID (Z-A)</option>
+                    <option value="semester-old">Semester (Old → New)</option>
+                    <option value="semester-new">Semester (New → Old)</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!--Content-->
+    <section id="content">
+
+        <!--Course list panel-->
+        <div id="courseListPanel">
+            <h2>Course List</h2>
+            <div id="courseList">
+                <p class="placeholder">Load a JSON file to see courses.</p>
+            </div>
+        </div>
+
+        <!--Course Details-->
+        <div id="courseDetailsPanel">
+            <h2>Course Details</h2>
+            <div id="courseDetails">
+                <p class="placeholder">Click on a course to see more details.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!--Footer for webpage-->
+<footer>
+    <p>Mini Project 2 - Course Explorer</p>
+</footer>
+
+<!--Connects the script.js to the webpage so we can upload files and sort/work with them-->
+<script src="script.js"></script>
+</body>
+</html>
