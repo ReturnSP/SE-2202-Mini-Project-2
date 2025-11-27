@@ -1,0 +1,159 @@
+/*Webpage Layout*/
+
+/*Applies consistant size to each element*/
+* {
+    box-sizing: border-box;
+}
+
+/*Basic Style settings for the page*/
+body {
+    margin: 0;
+    background: #f2f5f78f;
+    font-family: "Times New Roman", serif;
+    line-height: 1.5;
+    color: #333;
+}
+
+/*Basic style features for all header and footers*/
+header,footer {
+    background: #1f1f1f;
+    color: #fff;
+    padding: 12px 24px;
+    text-align: center;
+}
+
+/*Basic Style features for header*/
+header h1 {
+    margin: 0;
+    font-size: 1.6;
+    font-weight: 600;
+}
+
+/*Footer*/
+footer p {
+    margin: 0;
+    font-size: 1.0;
+}
+
+/*Main method for display*/
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 28px 28px;
+}
+
+/*Control panels for sorting and files*/
+#controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/*Code for each panels*/
+.panel {
+    flex: 1;
+    min-width: 260px;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #d3d3d3;
+    padding: 14px;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.05);
+}
+
+/*Code for each panel header*/ 
+.panel h2 {
+    margin-top: 0;
+    font-size: 1.05;
+    color: #444;
+    font-weight: 600;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 6px;
+}
+
+/* Filter Row Styles */
+.filter-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/*Filter label settings*/
+.filter-row label {
+    width: 95px;
+    font-size: 0.9;
+}
+
+/*Filter row selection settings*/
+.filter-row select {
+    flex: 1;
+    padding: 4px;
+    border-radius: 4px;
+    border: 1px solid #bbb;
+    font-size: 0.9;
+}
+
+/*Layout for all content*/
+#content {
+    display: flex;
+    gap: 14px;
+    min-height: 360px;
+}
+
+/*Course list panel settings*/
+#courseListPanel,
+#courseDetailsPanel {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #d3d3d3;
+    padding: 14px;
+}
+
+
+/*Scrollable course list*/
+#courseList {
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.placeholder {
+    font-style: italic;
+    color: #7a7a7a;
+}
+
+/*Course Item settings*/
+.course-item {
+    padding: 10px 6px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background 0.15s;
+    border-radius: 4px;
+}
+
+/*Course List hover effect*/
+.course-item:hover {
+    background: #e9f5ff;
+}
+
+/*Course item Border*/
+.course-item:last-child {
+    border-bottom: none;
+}
+
+
+/*Course Details items settings*/
+#courseDetails p {
+    margin: 4px 0;
+    font-size: 1;
+}
+
+/*Error box settings*/
+#errorBox {
+    margin-top: 10px;
+    color: #c62828;
+    font-size: 1;
+    font-weight: 500;
+}
